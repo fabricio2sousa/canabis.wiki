@@ -27,7 +27,7 @@ Por que escolher o AutoRentPro?
 
 Explore nossas ofertas e descubra como o Autocentro pode tornar sua experiência de arrendamento de veículos mais prática e agradável. Comece sua jornada hoje!
 
-|  CODIGO:8331 |       Descrição      |       Entrada      |       Saída      |
+|  CODIGO:8331 |       Descrição      e por horas |       Entrada  horários 07:30     |       Saída   ate 23:00 horas   |
 | -------| ---------------------| -------------------| -----------------|
 Cadastro do Cliente
 NOME:VANESSA DA S.M
