@@ -29,17 +29,29 @@ Explore nossas ofertas e descubra como o Autocentro pode tornar sua experiência
 
 |  CODIGO:1 
    Descrição     
+
    Entrada: NOME:VANESSA DA S.M
+
 END:SAO JOSE R.P.
+
 CEP:15054190
+
 TELEFONE:11 91234-5527
+
 EMAIL.VANESSA1SILVA1235@GMAIL.COM
+
 NASC:27/04/2005
+
 SEX:FEMININA
+
 OBSERVAÇÃO:SÃO JOSE DO RIO PRETO  
+
 data do cadastro: 24/08/2024 
+
 CPF:582.344.199.59 
+
 CNH:1
+
    Saída: Cadastro realizado com sucesso 
 
 
