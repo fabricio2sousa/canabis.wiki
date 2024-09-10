@@ -59,6 +59,8 @@ Saída: Cadastro realizado com sucesso
 
 
 
-|   Tipo    |       Descrição           |
-|-----------| ------------Arrendamento de veículos--------------|
-| Segurança |100 DO SEU VEICULO
+|   ID      |       Descrição    | Entrada | Saída |
+|-----------| -------------------| --------| --------|
+| FR 01     |Cadastro de usuário | Nome, email, cpf | cadastro realizado com sucesso |
+| FR 02     | Aluguel de veiculo |  Data locação, carro, valor| Contrato |
+| FR 02     | Aluguel de veiculo |  Data locação, carro, valor| Contrato |
