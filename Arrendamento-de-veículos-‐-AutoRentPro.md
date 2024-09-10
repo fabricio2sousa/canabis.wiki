@@ -27,17 +27,22 @@ Por que escolher o AutoRentPro?
 
 Explore nossas ofertas e descubra como o Autocentro pode tornar sua experiência de arrendamento de veículos mais prática e agradável. Comece sua jornada hoje!
 
-|  CODIGO:8331 |       Descrição      e por horas |       Entrada  horários 07:30     |       Saída   ate 23:00 horas   |
-| -------| ---------------------| -------------------| -----------------|
-Cadastro do Cliente
-NOME:VANESSA DA S.M
+|  CODIGO:1 
+   Descrição     
+   Entrada: NOME:VANESSA DA S.M
 END:SAO JOSE R.P.
 CEP:15054190
 TELEFONE:11 91234-5527
 EMAIL.VANESSA1SILVA1235@GMAIL.COM
 NASC:27/04/2005
 SEX:FEMININA
-OBSERVAÇÃO:SÃO JOSE DO RIO PRETO 
+OBSERVAÇÃO:SÃO JOSE DO RIO PRETO  
+data do cadastro: 24/08/2024 
+CPF:582.344.199.59 
+CNH:1
+   Saída: Cadastro realizado com sucesso 
+
+
 
 
 
