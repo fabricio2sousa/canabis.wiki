@@ -17,7 +17,7 @@ O que oferecemos:
 
 -Preços Transparentes: Sem taxas ocultas ou surpresas. Os preços são claros e incluem todos os custos necessários. Oferecemos também diversas opções de seguros e acessórios para que você possa personalizar sua experiência.
 
-Por que escolher o AutoRentPro?
+Por que escolher o Autocentro?
 
 -Qualidade e Confiança: Trabalhamos apenas com veículos de alta qualidade e mantemos rigorosos padrões de manutenção para garantir a sua segurança e conforto.
 
@@ -30,7 +30,8 @@ Explore nossas ofertas e descubra como o Autocentro pode tornar sua experiência
 |  CODIGO:1 
    Descrição     
 
-   Entrada: NOME:VANESSA DA S.M
+   Entrada: 
+NOME:VANESSA DA S.M
 
 END:SAO JOSE R.P.
 
@@ -52,7 +53,7 @@ CPF:582.344.199.59
 
 CNH:1
 
-   Saída: Cadastro realizado com sucesso 
+Saída: Cadastro realizado com sucesso 
 
 
 
