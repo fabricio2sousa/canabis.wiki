@@ -60,7 +60,7 @@ Saída: Cadastro realizado com sucesso
 
 
 |   ID      |       Descrição    | Entrada | Saída |
-|-----------| -------------------| --------| --------|
+|-----------| -------------------| --------| ------|
 | FR 01     |Cadastro de usuário | Nome, email, cpf | cadastro realizado com sucesso |
-| FR 02     | Aluguel de veiculo |  Data locação, carro, valor| Contrato |
+| FR 02     | Aluguel de veiculo |  Data locação, carro, valor|      Contrato        |
 | FR 02     | Aluguel de veiculo |  Data locação, carro, valor| Contrato |
